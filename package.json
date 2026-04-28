@@ -1,0 +1,16 @@
+{
+  "name": "roblox-railway-gen",
+  "version": "3.0.0",
+  "description": "Automatic Roblox account generator for Railway",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1",
+    "puppeteer": "^21.11.0",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  }
+}
